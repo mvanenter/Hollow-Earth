@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hollow Earth · Waitomo | Melanie van Enter</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071b18;color:#f3ecdb;font:17px/1.55 Georgia,serif}header,nav,.tools,footer{display:flex;flex-wrap:wrap;align-items:center;gap:14px}header,footer{justify-content:space-between;padding:17px 4vw;border-bottom:1px solid #314640}header b{letter-spacing:.32em;font-weight:400}button,a{color:#b4d7ca}button{font:inherit;background:none;cursor:pointer;border:none;padding:7px 10px;border-bottom:1px solid transparent}button[aria-pressed=true],button:hover{color:#fff2d9;border-color:#b2e7cb}main{display:grid;grid-template-columns: minmax(0,1fr) minmax(265px,26vw);align-items:center;gap:4vw;max-width:1700px;margin:auto;padding:2vw 5vw}#stage{position:relative;display:grid;place-items:center;min-width:0;height:76vh;background:radial-gradient(ellipse,#17362f,transparent 70%)}img,canvas{max-width:100%;max-height:100%;object-fit:contain;position:absolute}canvas{touch-action:none}img{width:100%;height:100%}h1{font-size:clamp(30px,3.4vw,58px);line-height:1.13;font-weight:400;margin:.5em 0}small,footer,.tools{font:14px/1.6 system-ui,sans-serif;color:#b7cfc3}small{letter-spacing:.14em}p{color:#d3dbcb}input{accent-color:#86cabb;vertical-align:middle;max-width:100%}.tools{gap:9px}.tools label{display:block;width:100%}input[type=range]{width:100%}[hidden]{display:none!important}footer{border-top:1px solid #314640;padding-bottom:26px}footer span{max-width:850px}#key{font-size:14px}#key i{font-style:normal;display:inline-block;margin-right:9px}#status{position:absolute;bottom:0;color:#fff}#plan{width:85%}
+@media(max-width:800px){main{display:block;padding:20px 5vw}#stage{height:56vh}header{justify-content:center}nav{gap:1px;justify-content:center;font-size:15px}aside{padding:17px 0}footer{font-size:12px}h1{font-size:30px}}
+</style>
+<header><b>HOLLOW EARTH</b><nav aria-label="Views"><button>Artwork</button><button>Plan</button><button>Terrain</button><button>3D caves</button></nav></header>
+<main><div id="stage"><img id="art" src="artwork.webp" alt="Interpretive limestone cutaway with survey inset"><img hidden id="plan" src="plan.svg" alt="Digitised cave outlines, stream group in teal"><div role="status" id="status"></div></div>
+<aside><small>WAITOMO · AOTEAROA NZ</small><h1 id="title">Artistic cutaway</h1><p id="note">Measured hillside, illustrative chambers. The enlarged openings, plants, water and glowworms are artistic choices. Cave positions are uncertain.</p>
+<a id="large" href="artwork.webp">View artwork in detail</a>
+<div class="tools" hidden>
+<label>Cutting plane<input type="range" min="-69" max="71" id="cut"></label>
+<label id="op">Terrain opacity<input type="range" id="alpha"></label>
+<label><input type="checkbox" id="only"> Isolate caves</label>
+<label><input type="checkbox" id="links"> Show inferred connections in red</label>
+<button id="reset">Reset view</button><span>Drag to orbit · Scroll to zoom</span>
+</div>
+<p id="key" hidden><i style="color:#38c3b8">Stream</i><i style="color:#f4c759">Upper route</i><i style="color:#c29bd7">Shared</i><i style="color:#ee8853">Mixed</i><i style="color:#bcc4bb">Unresolved</i></p>
+</aside></main>
+<footer><span>Melanie van Enter · Cartography &amp; Spatial Analysis<br>Measured ground from Waikato councils and Toitū Te Whenua LINZ, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Plan and models adapted from <a href="https://doi.org/10.5038/1827-806X.51.1.2411">Hendy, Merritt &amp; Corkill (2022)</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</span><span>Provisional registration · Unsuitable for navigation</span><span><a href="https://github.com/mvanenter/Hollow-Earth/releases/download/v1.0.0/Hollow-Earth-A2.pdf">A2 PDF</a> · <a href="https://github.com/mvanenter/Hollow-Earth/releases/download/v1.0.0/Hollow-Earth-300dpi.png">300 dpi PNG</a> · <a href="https://github.com/mvanenter/Hollow-Earth/blob/main/METHODS.md">Methods</a> · <a href="https://github.com/mvanenter/Hollow-Earth/blob/main/NOTICE.md">Credits &amp; reuse</a></span></footer>
+<script src="gallery.js"></script></html>
